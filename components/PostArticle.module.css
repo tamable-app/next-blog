@@ -39,3 +39,7 @@
   border: 1px solid var(--border);
   border-radius: var(--radius);
 }
+
+.signup:not(:empty) {
+  margin-top: 64px;
+}

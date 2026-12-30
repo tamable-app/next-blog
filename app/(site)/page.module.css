@@ -49,3 +49,7 @@
   margin-top: 16px;
   font-size: 14px;
 }
+
+.signup:not(:empty) {
+  padding-bottom: 96px;
+}

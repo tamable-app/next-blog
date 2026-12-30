@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import PostList from '@/components/PostList'
 import SeriesCard from '@/components/SeriesCard'
+import SignupForm from '@/components/SignupForm'
 import { pageMetadata } from '@/lib/site'
 import { content } from '@/lib/tamable'
 import site from '@/site.config'
@@ -23,6 +24,8 @@ export default async function Home() {
         <PostList posts={posts.slice(0, 5)} />
         <Link href="/blog" className={styles.all}>All posts →</Link>
       </section>
+
+      <div className={styles.signup}><SignupForm /></div>
 
       {series.length > 0 && (
         <section aria-labelledby="series" className={styles.series}>
