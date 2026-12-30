@@ -6,4 +6,5 @@ export const dynamic = 'force-dynamic'
 export const { GET, POST } = newsletterRoute({
   apiUrl: process.env.TAMABLE_API_URL || 'https://api.tamable.app/api/v1',
   readKey: process.env.TAMABLE_READ_KEY ?? '',
+  ipHeader: process.env.TAMABLE_IP_HEADER,
 })
