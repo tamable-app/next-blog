@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { hasXPost, isoDay, tagPath, type PostPage } from '@tamable/blog-kit'
 import SeriesNav from './SeriesNav'
+import SignupForm from './SignupForm'
 import XEmbeds from './XEmbeds'
 import styles from './PostArticle.module.css'
 
@@ -30,6 +31,7 @@ export default function PostArticle({ post, preview = false }: { post: PostPage,
       <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
       {hasXPost(post.html) && <XEmbeds />}
       {post.seriesNav && <SeriesNav nav={post.seriesNav} />}
+      {!preview && <div className={styles.signup}><SignupForm /></div>}
     </article>
   )
 }
